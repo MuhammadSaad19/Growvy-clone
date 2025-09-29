@@ -1,0 +1,108 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.title-heading{
+    font-weight: bold;
+    margin-left: 40px;
+    font-size: clamp(30px,7vw,65px);
+    line-height:clamp(10px,6vw,50px);
+    position: relative;
+    line-height: 0.789;
+}
+.green-title-text{
+    color: rgb(52, 176, 52); 
+    margin: 0; 
+    display: flex; 
+    flex-direction: row;
+    align-items: stretch; 
+    justify-content: space-evenly;
+}
+.detail{
+    font-size: clamp(15px,2vw,20px);
+    font-weight: 100;
+    line-height: 1;
+    margin-top:10px;
+    margin-bottom: 15px;
+}
+.with-text{
+    font-size: clamp(10px,5vw,30px);
+}
+.growvy-title{
+    margin-top: 20px;
+    font-size: clamp(45px,8vw,85px);
+}
+.container img{
+    width: 40vw ;
+}
+.business-text{
+    position: relative;
+}
+.business-text::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid rgb(52, 176, 52);
+    border-radius: 50%;
+    top: -10px;
+    left: 0;
+    transform: rotate(-5deg);
+}
+.business-text::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 4px solid rgb(52, 176, 52);
+    border-radius: 50%;
+    top:0;
+    left: 6px;
+    transform: rotate(-9deg);
+}
+
+.line{
+    border: 4px solid rgb(52, 176, 52);
+    margin-left: 70% ;
+    margin-right: 10%;
+    margin-top: 4%;
+    border-radius: 20px;
+}
+.about-text{
+    margin: 3% 10%;
+    font-size: clamp(15px,2vw,20px);
+}
+.job-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 40px 10%;
+}
+.job-container img{
+   width: 22vw;
+   object-fit: contain;
+}
+.job-details{
+    font-size: clamp(15px,2vw,23px);
+}
+.bold-text{
+    font-size: clamp(10px,7vw,40px);
+    font-weight: bold;
+    margin: auto;
+}
+.sign-in-text{
+    text-align: center;
+    margin: 60px 13%;
+}
+.sign-in-text-bold{
+    font-size: clamp(10px,7vw,40px);
+    font-weight: bold;
+}
+.sign-in-text button{
+    margin-top:12px ;
+}
+.squiggly-icon img{
+   width: 50vw;
+   margin: 0 22%;
+}

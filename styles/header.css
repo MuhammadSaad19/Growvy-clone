@@ -1,0 +1,56 @@
+/*Header Design*/
+.nav-bar{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    list-style: none;
+    border: 1.4px solid black;
+    border-radius: 20px;
+    font-weight:bold;
+    padding: 17px 0px;
+    margin:3vw 9vw;
+    align-content: center;
+}
+.nav-bar a:hover{
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+/*Footer design*/
+.about-tab{
+    display: flex;
+    align-items: center;
+    padding-left:20px ;
+    width: 100vw;
+}
+.about-tab-one {
+   width: 30vw;
+}
+.about-tab-one .about-text{
+    margin: 4px;
+}
+.icons{
+    display: flex;
+    align-items: center;
+}
+.icon img{
+    width: 55px;
+}
+.about-tab-nav{
+    font-weight: bold;
+}
+.about-tab-nav a{
+    text-decoration: none;
+    color: black;    
+}
+.about-tab-nav a:hover{
+    color: green;
+}
+.arrow-icon img{
+    width: 20vw;
+}
+.stars {
+    font-size: 20px;
+    color: rgb(61, 164, 61);
+    padding-left: 20px;
+}

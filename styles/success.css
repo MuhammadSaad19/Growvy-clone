@@ -1,0 +1,104 @@
+.join-text{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.join-text .bold-text{
+    margin-bottom: 20px;
+}
+.images{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.images img{
+    width: 15vw;
+}
+.sign-in-logo .sign-in-text{
+    margin: 0 13%;
+}
+.sign-in-logo img{
+    width: 20vw;
+    margin: 0 5%;
+}
+.review{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin:70px 0 ;
+    
+    flex-wrap: wrap;
+}
+.client-review{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 60px 30px 30px 30px;
+    margin: 30px;
+    position: relative;
+    background-color: white;
+    border-radius:20px ;
+}
+.review-stars{
+    color: gold;
+    font-size: 30px;
+}
+.client-review::after{
+    content: '';
+    position: absolute;
+    background-image: linear-gradient(to bottom right, #096424, #a3c63a);
+    width: 104%;
+    height: 108%;
+    z-index: -1;
+    top: -4px;
+    left: -5px; 
+    border-radius:30px ;
+}
+.profile{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: transparent;
+    border: 3px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -50px;
+    left: -50px;
+}
+.profile i {
+    font-size: 50px;
+}
+.squiggly-icon{
+    margin:30px;
+}
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px; 
+    margin-bottom: 20px;
+}
+
+.divider span {
+    display: block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgb(21, 167, 21);
+}
+
+
+.divider span:nth-child(6),
+.divider span:nth-child(7),
+.divider span:nth-child(9),
+.divider span:nth-child(10) {
+    width: 14px;
+    height: 14px;
+}
+
+.divider span:nth-child(8) {
+    width: 18px;
+    height: 18px; 
+}

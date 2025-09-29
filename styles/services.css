@@ -1,0 +1,46 @@
+
+.plan-layout-main{
+    display: flex;
+    margin: 70px 40px 20px 40px ;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.plan-layout-design{
+    margin-bottom : 60px;
+}
+.plan-layout{
+    border: 2px solid black;
+    border-radius:20px ;
+    width: 200px;
+    font-size:clamp(5px, 7vw, 15px) ;
+    align-items: center;
+    position: relative;
+    padding:80px 7px 50px 7px ;
+    text-align: center;
+    margin-right: 30px;
+}
+.plan-layout img{
+    width: 100px;
+    position: absolute;
+    left: 60px;
+    top: -50px;
+}
+.plan-layout .bold-text{
+    font-size:clamp(10px,8vw, 20px) ;
+}
+.plan-layout-design button{
+    margin-left: 45px;
+    margin-top: 20px;
+    padding-left:50px ;
+    padding-right: 50px;
+
+}
+.join-text{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.join-text .bold-text{
+    margin-bottom: 20px;
+}

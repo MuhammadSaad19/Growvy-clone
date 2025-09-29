@@ -1,0 +1,62 @@
+.plan-container{
+    text-align: center;
+    margin-top: 40px;
+}
+.plan-container .job-seeker{
+    margin: 0px 10vw;
+}
+.plan-container img{
+    width: 22vw;
+   object-fit: contain;
+}
+.plans-cost{
+    margin:60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    
+}
+.plan-cost{
+    font-size: 13px;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    background-color: white;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.plan-cost::after{
+    content: '';
+    border-radius: 20px;
+    position: absolute;
+    width: 102%;
+    height: 102%;
+    background-image: linear-gradient(to bottom right, #096424, #a3c63a);
+    z-index: -1;
+}
+
+.plan-bold-text{
+    font-weight: bold;
+    font-size: 20px;
+}
+.plan-cost span{
+    font-weight: bold;
+}
+.plan-cost-button{
+    display: flex;
+    flex-direction: column;
+}
+@media (max-width:950px){
+    .plans-cost{
+        display: block;
+    }
+    .plan-cost{
+        margin-bottom: 30px;
+    }
+    .plan-cost-button{
+        display: block;
+    }
+
+}
